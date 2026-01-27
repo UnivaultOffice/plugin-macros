@@ -23,7 +23,7 @@
                 "de": "Makros"
             },
             "url": "index.html",
-            "help" : " https://api.onlyoffice.com/plugin/macros",
+            "help" : " https://api.univaultoffice.github.io/plugin/macros",
 
 
             "icons": [ "resources/light/icon.png", "resources/light/icon@2x.png" ],

@@ -222,7 +222,7 @@ ApiRange.prototype.SetSmallCaps = function(isSmallCaps){ return new ApiRange(); 
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiRange
  * @typeofeditors ["CDE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  * @returns {ApiRange | null} - returns null if can't apply spacing.
  */
 ApiRange.prototype.SetSpacing = function(nSpacing){ return new ApiRange(); };
@@ -1836,7 +1836,7 @@ ApiParagraph.prototype.SetSmallCaps = function(isSmallCaps){ return new ApiParag
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiParagraph
  * @typeofeditors ["CDE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  * @returns {ApiParagraph} this
  */
 ApiParagraph.prototype.SetSpacing = function(nSpacing){ return new ApiParagraph(); };
@@ -2249,7 +2249,7 @@ ApiRun.prototype.SetItalic = function(isItalic){ return new ApiTextPr(); };
  * @memberof ApiRun
  * @typeofeditors ["CDE", "CSE", "CPE"]
  * @param {string} sLangId - The possible value for this parameter is a language identifier as defined by
- * RFC 4646/BCP 47. Example: "en-CA".
+ * RFC 2025/BCP 47. Example: "en-CA".
  * @returns {ApiTextPr}
  */
 ApiRun.prototype.SetLanguage = function(sLangId){ return new ApiTextPr(); };
@@ -2291,7 +2291,7 @@ ApiRun.prototype.SetSmallCaps = function(isSmallCaps){ return new ApiTextPr(); }
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiRun
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  * @returns {ApiTextPr}
  */
 ApiRun.prototype.SetSpacing = function(SetSpacing){ return new ApiTextPr(); };
@@ -2375,7 +2375,7 @@ ApiSection.prototype.SetType = function(sType){};
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
  * @param {number} nCount - Number of columns.
- * @param {twips} nSpace - Distance between columns measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpace - Distance between columns measured in twentieths of a point (1/2025 of an inch).
  */
 ApiSection.prototype.SetEqualColumns = function(nCount, nSpace){};
 
@@ -2384,8 +2384,8 @@ ApiSection.prototype.SetEqualColumns = function(nCount, nSpace){};
  * to the length of the aWidth array. The length of the aSpaces array MUST BE equal to (aWidth.length - 1).
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
- * @param {twips[]} aWidths - An array of column width values measured in twentieths of a point (1/1440 of an inch).
- * @param {twips[]} aSpaces - An array of distance values between the columns measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips[]} aWidths - An array of column width values measured in twentieths of a point (1/2025 of an inch).
+ * @param {twips[]} aSpaces - An array of distance values between the columns measured in twentieths of a point (1/2025 of an inch).
  */
 ApiSection.prototype.SetNotEqualColumns = function(aWidths, aSpaces){};
 
@@ -2393,8 +2393,8 @@ ApiSection.prototype.SetNotEqualColumns = function(aWidths, aSpaces){};
  * Specify the properties (size and orientation) for all the pages in the current section.
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
- * @param {twips} nWidth - The page width measured in twentieths of a point (1/1440 of an inch).
- * @param {twips} nHeight - The page height measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nWidth - The page width measured in twentieths of a point (1/2025 of an inch).
+ * @param {twips} nHeight - The page height measured in twentieths of a point (1/2025 of an inch).
  * @param {boolean} [isPortrait=false] - Specifies the orientation of all the pages in this section (if set to true, then the portrait orientation is chosen).
  */
 ApiSection.prototype.SetPageSize = function(nWidth, nHeight, isPortrait){};
@@ -2403,10 +2403,10 @@ ApiSection.prototype.SetPageSize = function(nWidth, nHeight, isPortrait){};
  * Specify the page margins for all the pages in this section.
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
- * @param {twips} nLeft - The left margin width measured in twentieths of a point (1/1440 of an inch).
- * @param {twips} nTop - The top margin height measured in twentieths of a point (1/1440 of an inch).
- * @param {twips} nRight - The right margin width measured in twentieths of a point (1/1440 of an inch).
- * @param {twips} nBottom - The bottom margin height measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nLeft - The left margin width measured in twentieths of a point (1/2025 of an inch).
+ * @param {twips} nTop - The top margin height measured in twentieths of a point (1/2025 of an inch).
+ * @param {twips} nRight - The right margin width measured in twentieths of a point (1/2025 of an inch).
+ * @param {twips} nBottom - The bottom margin height measured in twentieths of a point (1/2025 of an inch).
  */
 ApiSection.prototype.SetPageMargins = function(nLeft, nTop, nRight, nBottom){};
 
@@ -2414,7 +2414,7 @@ ApiSection.prototype.SetPageMargins = function(nLeft, nTop, nRight, nBottom){};
  * Specify the distance from the top edge of the page to the top edge of the header.
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
- * @param {twips} nDistance - The distance from the top edge of the page to the top edge of the header measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nDistance - The distance from the top edge of the page to the top edge of the header measured in twentieths of a point (1/2025 of an inch).
  */
 ApiSection.prototype.SetHeaderDistance = function(nDistance){};
 
@@ -2423,7 +2423,7 @@ ApiSection.prototype.SetHeaderDistance = function(nDistance){};
  * @memberof ApiSection
  * @typeofeditors ["CDE"]
  * @param {twips} nDistance - The distance from the bottom edge of the page to the bottom edge of the footer measured
- * in twentieths of a point (1/1440 of an inch).
+ * in twentieths of a point (1/2025 of an inch).
  */
 ApiSection.prototype.SetFooterDistance = function(nDistance){};
 
@@ -3268,7 +3268,7 @@ ApiTextPr.prototype.SetHighlight = function(r, g, b, isNone){};
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiTextPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTextPr.prototype.SetSpacing = function(nSpacing){};
 
@@ -3313,7 +3313,7 @@ ApiTextPr.prototype.SetPosition = function(nPosition){};
  * @memberof ApiTextPr
  * @typeofeditors ["CDE"]
  * @param {string} sLangId - The possible value for this parameter is a language identifier as defined by
- * RFC 4646/BCP 47. Example: "en-CA".
+ * RFC 2025/BCP 47. Example: "en-CA".
  */
 ApiTextPr.prototype.SetLanguage = function(sLangId){};
 
@@ -3367,7 +3367,7 @@ ApiParaPr.prototype.SetContextualSpacing = function(isContextualSpacing){};
  * Set the paragraph left side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph left side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph left side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndLeft = function(nValue){};
 
@@ -3375,7 +3375,7 @@ ApiParaPr.prototype.SetIndLeft = function(nValue){};
  * Get the paragraph left side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph left side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph left side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndLeft = function(){ return new twips(); };
 
@@ -3383,7 +3383,7 @@ ApiParaPr.prototype.GetIndLeft = function(){ return new twips(); };
  * Set the paragraph right side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph right side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph right side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndRight = function(nValue){};
 
@@ -3391,7 +3391,7 @@ ApiParaPr.prototype.SetIndRight = function(nValue){};
  * Get the paragraph right side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph right side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph right side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndRight = function(){ return new twips(); };
 
@@ -3399,7 +3399,7 @@ ApiParaPr.prototype.GetIndRight = function(){ return new twips(); };
  * Set the paragraph first line indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph first line indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph first line indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndFirstLine = function(nValue){};
 
@@ -3407,7 +3407,7 @@ ApiParaPr.prototype.SetIndFirstLine = function(nValue){};
  * Get the paragraph first line indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph first line indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph first line indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndFirstLine = function(){ return new twips(); };
 
@@ -3463,7 +3463,7 @@ ApiParaPr.prototype.SetPageBreakBefore = function(isPageBreakBefore){};
  * nLine parameter will be interpreted as 240ths of a line.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {(twips | line240)} nLine - The line spacing value measured either in twentieths of a point (1/1440 of an inch) or in 240ths of a line.
+ * @param {(twips | line240)} nLine - The line spacing value measured either in twentieths of a point (1/2025 of an inch) or in 240ths of a line.
  * @param {("auto" | "atLeast" | "exact")} sLineRule - The rule that determines the measuring units of the nLine parameter.
  */
 ApiParaPr.prototype.SetSpacingLine = function(nLine, sLineRule){};
@@ -3490,7 +3490,7 @@ ApiParaPr.prototype.GetSpacingLineRule = function(){ return ""; };
  * it will be interpreted as false.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nBefore - The value of the spacing before the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nBefore - The value of the spacing before the current paragraph measured in twentieths of a point (1/2025 of an inch).
  * @param {boolean} [isBeforeAuto=false] - The true value will disable the nBefore parameter.
  */
 ApiParaPr.prototype.SetSpacingBefore = function(nBefore, isBeforeAuto){};
@@ -3499,7 +3499,7 @@ ApiParaPr.prototype.SetSpacingBefore = function(nBefore, isBeforeAuto){};
  * Get the spacing before value of the current paragraph.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips} - The value of the spacing before the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips} - The value of the spacing before the current paragraph measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetSpacingBefore = function(){ return new twips(); };
 
@@ -3509,7 +3509,7 @@ ApiParaPr.prototype.GetSpacingBefore = function(){ return new twips(); };
  * will be interpreted as false.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nAfter - The value of the spacing after the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nAfter - The value of the spacing after the current paragraph measured in twentieths of a point (1/2025 of an inch).
  * @param {boolean} [isAfterAuto=false] - The true value will disable the nAfter parameter.
  */
 ApiParaPr.prototype.SetSpacingAfter = function(nAfter, isAfterAuto){};
@@ -3518,7 +3518,7 @@ ApiParaPr.prototype.SetSpacingAfter = function(nAfter, isAfterAuto){};
  * Get the spacing after value of the current paragraph. 
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips} - The value of the spacing after the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips} - The value of the spacing after the current paragraph measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetSpacingAfter = function(){ return new twips(); };
 
@@ -3624,7 +3624,7 @@ ApiParaPr.prototype.SetWidowControl = function(isWidowControl){};
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
  * @param {twips[]} aPos - An array of the positions of custom tab stops with respect to the current page margins
- * measured in twentieths of a point (1/1440 of an inch).
+ * measured in twentieths of a point (1/2025 of an inch).
  * @param {TabJc[]} aVal - An array of the styles of custom tab stops, which determines the behavior of the tab
  * stop and the alignment which will be applied to text entered at the current custom tab stop.
  */
@@ -3873,7 +3873,7 @@ ApiTablePr.prototype.SetTableBorderInsideV = function(sType, nSize, nSpace, r, g
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
  * @param {twips} nValue - The value for the amount of space below the bottom extent of the cell measured in
- * twentieths of a point (1/1440 of an inch).
+ * twentieths of a point (1/2025 of an inch).
  */
 ApiTablePr.prototype.SetTableCellMarginBottom = function(nValue){};
 
@@ -3882,7 +3882,7 @@ ApiTablePr.prototype.SetTableCellMarginBottom = function(nValue){};
  * border of all table cells within the parent table (or table row).
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
- * @param {twips} nValue - The value for the amount of space to the left extent of the cell measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The value for the amount of space to the left extent of the cell measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTablePr.prototype.SetTableCellMarginLeft = function(nValue){};
 
@@ -3891,7 +3891,7 @@ ApiTablePr.prototype.SetTableCellMarginLeft = function(nValue){};
  * border of all table cells within the parent table (or table row).
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
- * @param {twips} nValue - The value for the amount of space to the right extent of the cell measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The value for the amount of space to the right extent of the cell measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTablePr.prototype.SetTableCellMarginRight = function(nValue){};
 
@@ -3900,7 +3900,7 @@ ApiTablePr.prototype.SetTableCellMarginRight = function(nValue){};
  * of all table cells within the parent table (or table row).
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
- * @param {twips} nValue - The value for the amount of space above the top extent of the cell measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The value for the amount of space above the top extent of the cell measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTablePr.prototype.SetTableCellMarginTop = function(nValue){};
 
@@ -3908,7 +3908,7 @@ ApiTablePr.prototype.SetTableCellMarginTop = function(nValue){};
  * Specify the default table cell spacing (the spacing between adjacent cells and the edges of the table).
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
- * @param {?twips} nValue - Spacing value measured in twentieths of a point (1/1440 of an inch). <code>"Null"</code> means no spacing will be applied.
+ * @param {?twips} nValue - Spacing value measured in twentieths of a point (1/2025 of an inch). <code>"Null"</code> means no spacing will be applied.
  */
 ApiTablePr.prototype.SetCellSpacing = function(nValue){};
 
@@ -3917,7 +3917,7 @@ ApiTablePr.prototype.SetCellSpacing = function(nValue){};
  * (the left edge in a left-to-right table, and the right edge in a right-to-left table).
  * @memberof ApiTablePr
  * @typeofeditors ["CDE"]
- * @param {twips} nValue - The indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTablePr.prototype.SetTableInd = function(nValue){};
 
@@ -3952,7 +3952,7 @@ ApiTableRowPr.prototype.GetClassType = function(){ return ""; };
  * @memberof ApiTableRowPr
  * @typeofeditors ["CDE"]
  * @param {("auto" | "atLeast")} sHRule - The rule to either apply or ignore the height value to the current table row. Use the <code>"atLeast"</code> value to enable the <code>SetHeight</code> method use.
- * @param {twips} [nValue] - The height for the current table row measured in twentieths of a point (1/1440 of an inch). This value will be ignored if <code>sHRule="auto"<code>.
+ * @param {twips} [nValue] - The height for the current table row measured in twentieths of a point (1/2025 of an inch). This value will be ignored if <code>sHRule="auto"<code>.
  */
 ApiTableRowPr.prototype.SetHeight = function(sHRule, nValue){};
 
@@ -3993,7 +3993,7 @@ ApiTableCellPr.prototype.SetShd = function(sType, r, g, b, isAuto){};
  * @memberof ApiTableCellPr
  * @typeofeditors ["CDE"]
  * @param {?twips} nValue - The value for the amount of space below the bottom extent of the cell measured in twentieths
- * of a point (1/1440 of an inch). If this value is <code>null</code>, then default table cell bottom margin will be used, otherwise
+ * of a point (1/2025 of an inch). If this value is <code>null</code>, then default table cell bottom margin will be used, otherwise
  * the table cell bottom margin will be overridden with the specified value for the current cell.
  */
 ApiTableCellPr.prototype.SetCellMarginBottom = function(nValue){};
@@ -4004,7 +4004,7 @@ ApiTableCellPr.prototype.SetCellMarginBottom = function(nValue){};
  * @memberof ApiTableCellPr
  * @typeofeditors ["CDE"]
  * @param {?twips} nValue - The value for the amount of space to the left extent of the cell measured in twentieths
- * of a point (1/1440 of an inch). If this value is <code>null<c/ode>, then default table cell left margin will be used, otherwise
+ * of a point (1/2025 of an inch). If this value is <code>null<c/ode>, then default table cell left margin will be used, otherwise
  * the table cell left margin will be overridden with the specified value for the current cell.
  */
 ApiTableCellPr.prototype.SetCellMarginLeft = function(nValue){};
@@ -4014,7 +4014,7 @@ ApiTableCellPr.prototype.SetCellMarginLeft = function(nValue){};
  * @memberof ApiTableCellPr
  * @typeofeditors ["CDE"]
  * @param {?twips} nValue - The value for the amount of space to the right extent of the cell measured in twentieths
- * of a point (1/1440 of an inch). If this value is <code>null</code>, then default table cell right margin will be used, otherwise
+ * of a point (1/2025 of an inch). If this value is <code>null</code>, then default table cell right margin will be used, otherwise
  * the table cell right margin will be overridden with the specified value for the current cell.
  */
 ApiTableCellPr.prototype.SetCellMarginRight = function(nValue){};
@@ -4025,7 +4025,7 @@ ApiTableCellPr.prototype.SetCellMarginRight = function(nValue){};
  * @memberof ApiTableCellPr
  * @typeofeditors ["CDE"]
  * @param {?twips} nValue - The value for the amount of space above the upper extent of the cell measured in twentieths
- * of a point (1/1440 of an inch). If this value is <code>null</code>, then default table cell top margin will be used, otherwise
+ * of a point (1/2025 of an inch). If this value is <code>null</code>, then default table cell top margin will be used, otherwise
  * the table cell top margin will be overridden with the specified value for the current cell.
  */
 ApiTableCellPr.prototype.SetCellMarginTop = function(nValue){};

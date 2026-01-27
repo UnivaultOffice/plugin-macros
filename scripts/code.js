@@ -6,7 +6,7 @@ function on_init_server(type)
     window.initCounter |= type;
     if (window.initCounter === 3)
     {
-        load_library("onlyoffice", "./libs/" + Asc.plugin.info.editorType + "/api.js");
+        load_library("univaultoffice", "./libs/" + Asc.plugin.info.editorType + "/api.js");
     }
 }
 

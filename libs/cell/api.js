@@ -912,7 +912,7 @@ ApiRun.prototype.SetItalic = function(isItalic){ return new ApiTextPr(); };
  * @memberof ApiRun
  * @typeofeditors ["CDE", "CSE", "CPE"]
  * @param {string} sLangId - The possible value for this parameter is a language identifier as defined by
- * RFC 4646/BCP 47. Example: "en-CA".
+ * RFC 2025/BCP 47. Example: "en-CA".
  * @returns {ApiTextPr}
  */
 ApiRun.prototype.SetLanguage = function(sLangId){ return new ApiTextPr(); };
@@ -954,7 +954,7 @@ ApiRun.prototype.SetSmallCaps = function(isSmallCaps){ return new ApiTextPr(); }
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiRun
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  * @returns {ApiTextPr}
  */
 ApiRun.prototype.SetSpacing = function(SetSpacing){ return new ApiTextPr(); };
@@ -1089,7 +1089,7 @@ ApiTextPr.prototype.SetVertAlign = function(sType){};
  * Set text spacing measured in twentieths of a point.
  * @memberof ApiTextPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nSpacing - The value of the text spacing measured in twentieths of a point (1/2025 of an inch).
  */
 ApiTextPr.prototype.SetSpacing = function(nSpacing){};
 
@@ -1138,7 +1138,7 @@ ApiParaPr.prototype.GetClassType = function(){ return ""; };
  * Set the paragraph left side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph left side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph left side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndLeft = function(nValue){};
 
@@ -1146,7 +1146,7 @@ ApiParaPr.prototype.SetIndLeft = function(nValue){};
  * Get the paragraph left side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph left side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph left side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndLeft = function(){ return new twips(); };
 
@@ -1154,7 +1154,7 @@ ApiParaPr.prototype.GetIndLeft = function(){ return new twips(); };
  * Set the paragraph right side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph right side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph right side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndRight = function(nValue){};
 
@@ -1162,7 +1162,7 @@ ApiParaPr.prototype.SetIndRight = function(nValue){};
  * Get the paragraph right side indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph right side indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph right side indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndRight = function(){ return new twips(); };
 
@@ -1170,7 +1170,7 @@ ApiParaPr.prototype.GetIndRight = function(){ return new twips(); };
  * Set the paragraph first line indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nValue - The paragraph first line indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nValue - The paragraph first line indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.SetIndFirstLine = function(nValue){};
 
@@ -1178,7 +1178,7 @@ ApiParaPr.prototype.SetIndFirstLine = function(nValue){};
  * Get the paragraph first line indentation.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips | undefined} - The paragraph first line indentation value measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips | undefined} - The paragraph first line indentation value measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetIndFirstLine = function(){ return new twips(); };
 
@@ -1206,7 +1206,7 @@ ApiParaPr.prototype.GetJc = function(){ return ""; };
  * nLine parameter will be interpreted as 240ths of a line.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {(twips | line240)} nLine - The line spacing value measured either in twentieths of a point (1/1440 of an inch) or in 240ths of a line.
+ * @param {(twips | line240)} nLine - The line spacing value measured either in twentieths of a point (1/2025 of an inch) or in 240ths of a line.
  * @param {("auto" | "atLeast" | "exact")} sLineRule - The rule that determines the measuring units of the nLine parameter.
  */
 ApiParaPr.prototype.SetSpacingLine = function(nLine, sLineRule){};
@@ -1233,7 +1233,7 @@ ApiParaPr.prototype.GetSpacingLineRule = function(){ return ""; };
  * it will be interpreted as false.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nBefore - The value of the spacing before the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nBefore - The value of the spacing before the current paragraph measured in twentieths of a point (1/2025 of an inch).
  * @param {boolean} [isBeforeAuto=false] - The true value will disable the nBefore parameter.
  */
 ApiParaPr.prototype.SetSpacingBefore = function(nBefore, isBeforeAuto){};
@@ -1242,7 +1242,7 @@ ApiParaPr.prototype.SetSpacingBefore = function(nBefore, isBeforeAuto){};
  * Get the spacing before value of the current paragraph.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips} - The value of the spacing before the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips} - The value of the spacing before the current paragraph measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetSpacingBefore = function(){ return new twips(); };
 
@@ -1252,7 +1252,7 @@ ApiParaPr.prototype.GetSpacingBefore = function(){ return new twips(); };
  * will be interpreted as false.
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @param {twips} nAfter - The value of the spacing after the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @param {twips} nAfter - The value of the spacing after the current paragraph measured in twentieths of a point (1/2025 of an inch).
  * @param {boolean} [isAfterAuto=false] - The true value will disable the nAfter parameter.
  */
 ApiParaPr.prototype.SetSpacingAfter = function(nAfter, isAfterAuto){};
@@ -1261,7 +1261,7 @@ ApiParaPr.prototype.SetSpacingAfter = function(nAfter, isAfterAuto){};
  * Get the spacing after value of the current paragraph. 
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
- * @returns {twips} - The value of the spacing after the current paragraph measured in twentieths of a point (1/1440 of an inch).
+ * @returns {twips} - The value of the spacing after the current paragraph measured in twentieths of a point (1/2025 of an inch).
  */
 ApiParaPr.prototype.GetSpacingAfter = function(){ return new twips(); };
 
@@ -1271,7 +1271,7 @@ ApiParaPr.prototype.GetSpacingAfter = function(){ return new twips(); };
  * @memberof ApiParaPr
  * @typeofeditors ["CDE", "CSE", "CPE"]
  * @param {twips[]} aPos - An array of the positions of custom tab stops with respect to the current page margins
- * measured in twentieths of a point (1/1440 of an inch).
+ * measured in twentieths of a point (1/2025 of an inch).
  * @param {TabJc[]} aVal - An array of the styles of custom tab stops, which determines the behavior of the tab
  * stop and the alignment which will be applied to text entered at the current custom tab stop.
  */
